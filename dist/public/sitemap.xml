@@ -250,6 +250,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fit-fusion.eu/blog/metabolism-myths"/>
   </url>
   <url>
+    <loc>https://fit-fusion.eu/blog/pickleball-fitness-injury-prevention</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fit-fusion.eu/blog/pickleball-fitness-injury-prevention?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://fit-fusion.eu/blog/pickleball-fitness-injury-prevention?lang=hu"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fit-fusion.eu/blog/pickleball-fitness-injury-prevention?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fit-fusion.eu/blog/pickleball-fitness-injury-prevention"/>
+  </url>
+  <url>
     <loc>https://fit-fusion.eu/blog/pre-post-workout-nutrition</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
